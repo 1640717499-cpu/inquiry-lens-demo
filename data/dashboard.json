@@ -1,0 +1,27 @@
+{
+  "formal_count": 552,
+  "human_review_count": 522,
+  "company_count": 153,
+  "pair_count": 165,
+  "label_distribution": {
+    "充分回答": 353,
+    "部分回答": 156,
+    "证据不足": 10,
+    "未回答": 25,
+    "N/A": 8
+  },
+  "year_distribution": {
+    "2020": 131,
+    "2021": 144,
+    "2022": 137,
+    "2023": 140
+  },
+  "tier_distribution": {
+    "B_LEGACY_VERIFIED_INPUT": 522,
+    "A_STRICT_GROUNDED": 30
+  },
+  "comparable_count": 514,
+  "agreement_rate": 0.7490272373540856,
+  "gwet_ac1": 0.7152132888439103,
+  "three_class_rate": 0.7859922178988327
+}

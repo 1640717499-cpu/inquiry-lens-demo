@@ -1,0 +1,32 @@
+{
+  "atomic_id": "H0423-A01",
+  "evaluation_sample_id": "H0423",
+  "pair_id": "PAIR_0807",
+  "company": "兰州黄河",
+  "sec_code": "000929",
+  "report_year": "2023",
+  "question_no": "4",
+  "atomic_requirement": "说明交易对手方是否与公司、实际控制人、控股股东、董事、监事、高级管理人员存在关联关系",
+  "main_label": "充分回答",
+  "quality_tier": "B_LEGACY_VERIFIED_INPUT",
+  "risk_labels": [],
+  "reason": "回复明确说明交易对手方兰州易兴及天庆集团与公司及相关人员不存在关联关系，直接回应了关联关系核查要求。",
+  "evidence_quotes": [
+    "兰州易兴及天庆集团与公司及公司实际控制人、控股股东、董事、监事、高级管理人员等不存在关联关系"
+  ],
+  "preview": "说明交易对手方是否与公司、实际控制人、控股股东、董事、监事、高级管理人员存在关联关系｜回复明确说明交易对手方兰州易兴及天庆集团与公司及相关人员不存在关联关系，直接回应了关联关系核查要求。",
+  "inquiry_text": "（3）说明交易对手方是否与你公司、实际控制人、控股股\n东、董事、监事、高级管理人员存在关联关系，并自查说明是否\n存在因转让孙公司股权形成财务资助的情形。",
+  "reply_evidence_text": "。\n经核查，交易对手方兰州易兴为甘肃本土房地产龙头企业甘肃天庆房地产集团有限\n公司的全资子公司，兰州易兴及天庆集团与公司及公司实际控制人、控股股东、董事、\n监事、高级管理人员等不存在关联关系，亦不存在因转让孙公司甘肃庆河股权而形成财\n务资助的情形。",
+  "action_code": "A01",
+  "subject_code": "T05",
+  "evidence_slot_code": "E01",
+  "applicability": "APPLICABLE",
+  "rulebook_version": "问询透镜_v1.0_正式冻结版",
+  "accuracy_benchmark_eligible": false,
+  "human_review": {
+    "label": "充分回答",
+    "direction": "EXACT_MATCH",
+    "reason": "回复对交易对手方背景及原子列明的全部主体作出明确无关联关系结论。",
+    "confidence": "HIGH"
+  }
+}

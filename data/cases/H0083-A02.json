@@ -1,0 +1,34 @@
+{
+  "atomic_id": "H0083-A02",
+  "evaluation_sample_id": "H0083",
+  "pair_id": "PAIR_0155",
+  "company": "ST摩登",
+  "sec_code": "002656",
+  "report_year": "2020",
+  "question_no": "11",
+  "atomic_requirement": "说明业绩下滑程度与行业变化趋势是否一致",
+  "main_label": "部分回答",
+  "quality_tier": "B_LEGACY_VERIFIED_INPUT",
+  "risk_labels": [
+    "R04"
+  ],
+  "reason": "回复仅定性说明'下滑趋势与行业相符，但下滑程度超出行业平均幅度'，未提供具体比较数据或行业数据来源，比较分析不完整。",
+  "evidence_quotes": [
+    "公司业绩下滑趋势与行业相符，但下滑程度超出行业平均幅度"
+  ],
+  "preview": "说明业绩下滑程度与行业变化趋势是否一致｜回复仅定性说明'下滑趋势与行业相符，但下滑程度超出行业平均幅度'，未提供具体比较数据或行业数据来源，比较分析不完整。",
+  "inquiry_text": "（2）说明你公司持续盈利能力或经营环境是否发生重大不利变\n化，业绩下滑程度与行业变化趋势是否一致，你公司拟采取的应对措\n施（如有）及实施效果。",
+  "reply_evidence_text": "。\n结合本题第一问之回复，公司业绩下滑趋势与行业相符，但下滑程度超出行\n业平均幅度，公司持续盈利能力或经营环境未发生重大不利变化，公司已采取及\n拟采取的措施包括：\n1、2020 年，公司剥离了持续盈利能力弱、投资回报周期长的子公司，整合\n资源聚焦发展主营业务；\n2、2020 年，公司面对疫情的冲击，及时调整产品销售结构、清理库存货品，\n并根据订单数量调整货品采购结构，避免了大量存货堆积；\n3、公司加快数字化系统建设，增强终端销售支持和总部人员管理力度；\n4、完善内审、内控环节，尤其是付款申请、合同审批流程，加强费用管控。\n【问题12】",
+  "action_code": "A03",
+  "subject_code": "T01",
+  "evidence_slot_code": "E04",
+  "applicability": "APPLICABLE",
+  "rulebook_version": "问询透镜_v1.0_正式冻结版",
+  "accuracy_benchmark_eligible": false,
+  "human_review": {
+    "label": "REVIEW_REQUIRED",
+    "direction": "SOURCE_REVIEW_REQUIRED",
+    "reason": "当前证据仅引用未提供的第一问回复，缺少判断行业趋势一致性及下滑幅度所必需的比较材料。",
+    "confidence": "LOW"
+  }
+}

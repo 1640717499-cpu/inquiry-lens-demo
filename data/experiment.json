@@ -1,0 +1,354 @@
+{
+  "status": "PASS",
+  "comparison_scope": "522_FORMAL_B_LEGACY_VERIFIED_INPUT_ATOMS",
+  "deepseek_model": "deepseek-v4-flash",
+  "rulebook_version": "问询透镜_v1.0_正式冻结版",
+  "total_joined_atoms": 522,
+  "comparable_atoms": 514,
+  "source_review_required_atoms": 8,
+  "exact_match_count": 385,
+  "comparable_exact_match_rate": 0.7490272373540856,
+  "collapsed_three_class_match_count": 404,
+  "collapsed_three_class_match_rate": 0.7859922178988327,
+  "binary_sufficiency_comparable_count": 503,
+  "binary_sufficiency_match_count": 396,
+  "binary_sufficiency_match_rate": 0.7872763419483101,
+  "agreement_statistics": {
+    "observed_agreement": 0.7490272373540856,
+    "cohen_kappa": 0.4775558444628294,
+    "gwet_ac1": 0.7152132888439103
+  },
+  "deepseek_label_distribution": {
+    "充分回答": 330,
+    "N/A": 8,
+    "部分回答": 152,
+    "未回答": 24,
+    "证据不足": 8
+  },
+  "human_review_label_distribution": {
+    "充分回答": 376,
+    "部分回答": 86,
+    "N/A": 11,
+    "证据不足": 20,
+    "未回答": 21,
+    "REVIEW_REQUIRED": 8
+  },
+  "comparison_direction_distribution": {
+    "EXACT_MATCH": 385,
+    "DEEPSEEK_LENIENTER": 37,
+    "DEEPSEEK_STRICTER": 89,
+    "SOURCE_REVIEW_REQUIRED": 8,
+    "APPLICABILITY_DISAGREEMENT": 3
+  },
+  "confusion_matrix": {
+    "充分回答": {
+      "充分回答": 299,
+      "部分回答": 19,
+      "证据不足": 11,
+      "未回答": 0,
+      "N/A": 1,
+      "REVIEW_REQUIRED": 0
+    },
+    "部分回答": {
+      "充分回答": 75,
+      "部分回答": 59,
+      "证据不足": 7,
+      "未回答": 2,
+      "N/A": 2,
+      "REVIEW_REQUIRED": 7
+    },
+    "证据不足": {
+      "充分回答": 1,
+      "部分回答": 3,
+      "证据不足": 2,
+      "未回答": 2,
+      "N/A": 0,
+      "REVIEW_REQUIRED": 0
+    },
+    "未回答": {
+      "充分回答": 1,
+      "部分回答": 5,
+      "证据不足": 0,
+      "未回答": 17,
+      "N/A": 0,
+      "REVIEW_REQUIRED": 1
+    },
+    "N/A": {
+      "充分回答": 0,
+      "部分回答": 0,
+      "证据不足": 0,
+      "未回答": 0,
+      "N/A": 8,
+      "REVIEW_REQUIRED": 0
+    }
+  },
+  "per_label_metrics": {
+    "充分回答": {
+      "true_positive": 299,
+      "false_positive": 31,
+      "false_negative": 77,
+      "precision": 0.906060606060606,
+      "recall": 0.7952127659574468,
+      "f1": 0.8470254957507082
+    },
+    "部分回答": {
+      "true_positive": 59,
+      "false_positive": 86,
+      "false_negative": 27,
+      "precision": 0.4068965517241379,
+      "recall": 0.686046511627907,
+      "f1": 0.5108225108225107
+    },
+    "证据不足": {
+      "true_positive": 2,
+      "false_positive": 6,
+      "false_negative": 18,
+      "precision": 0.25,
+      "recall": 0.1,
+      "f1": 0.14285714285714288
+    },
+    "未回答": {
+      "true_positive": 17,
+      "false_positive": 6,
+      "false_negative": 4,
+      "precision": 0.7391304347826086,
+      "recall": 0.8095238095238095,
+      "f1": 0.7727272727272727
+    },
+    "N/A": {
+      "true_positive": 8,
+      "false_positive": 0,
+      "false_negative": 3,
+      "precision": 1,
+      "recall": 0.7272727272727273,
+      "f1": 0.8421052631578948
+    }
+  },
+  "action_code_exact_match_rate_all_522": 0.7030651340996169,
+  "subject_code_exact_match_rate_all_522": 0.5172413793103449,
+  "evidence_slot_code_exact_match_rate_all_522": 0.6628352490421456,
+  "agreement_by_year": [
+    {
+      "report_year": "2020",
+      "comparable_count": 122,
+      "exact_match_count": 88,
+      "exact_match_rate": 0.7213114754098361
+    },
+    {
+      "report_year": "2021",
+      "comparable_count": 131,
+      "exact_match_count": 97,
+      "exact_match_rate": 0.7404580152671756
+    },
+    {
+      "report_year": "2022",
+      "comparable_count": 129,
+      "exact_match_count": 99,
+      "exact_match_rate": 0.7674418604651163
+    },
+    {
+      "report_year": "2023",
+      "comparable_count": 132,
+      "exact_match_count": 101,
+      "exact_match_rate": 0.7651515151515151
+    }
+  ],
+  "agreement_by_human_review_batch": [
+    {
+      "human_review_batch": 1,
+      "comparable_count": 18,
+      "exact_match_count": 15,
+      "exact_match_rate": 0.8333333333333334
+    },
+    {
+      "human_review_batch": 10,
+      "comparable_count": 21,
+      "exact_match_count": 11,
+      "exact_match_rate": 0.5238095238095238
+    },
+    {
+      "human_review_batch": 11,
+      "comparable_count": 22,
+      "exact_match_count": 16,
+      "exact_match_rate": 0.7272727272727273
+    },
+    {
+      "human_review_batch": 12,
+      "comparable_count": 21,
+      "exact_match_count": 17,
+      "exact_match_rate": 0.8095238095238095
+    },
+    {
+      "human_review_batch": 13,
+      "comparable_count": 13,
+      "exact_match_count": 10,
+      "exact_match_rate": 0.7692307692307693
+    },
+    {
+      "human_review_batch": 14,
+      "comparable_count": 20,
+      "exact_match_count": 13,
+      "exact_match_rate": 0.65
+    },
+    {
+      "human_review_batch": 15,
+      "comparable_count": 20,
+      "exact_match_count": 19,
+      "exact_match_rate": 0.95
+    },
+    {
+      "human_review_batch": 16,
+      "comparable_count": 21,
+      "exact_match_count": 18,
+      "exact_match_rate": 0.8571428571428571
+    },
+    {
+      "human_review_batch": 17,
+      "comparable_count": 21,
+      "exact_match_count": 15,
+      "exact_match_rate": 0.7142857142857143
+    },
+    {
+      "human_review_batch": 18,
+      "comparable_count": 19,
+      "exact_match_count": 17,
+      "exact_match_rate": 0.8947368421052632
+    },
+    {
+      "human_review_batch": 19,
+      "comparable_count": 17,
+      "exact_match_count": 11,
+      "exact_match_rate": 0.6470588235294118
+    },
+    {
+      "human_review_batch": 2,
+      "comparable_count": 19,
+      "exact_match_count": 15,
+      "exact_match_rate": 0.7894736842105263
+    },
+    {
+      "human_review_batch": 20,
+      "comparable_count": 19,
+      "exact_match_count": 12,
+      "exact_match_rate": 0.631578947368421
+    },
+    {
+      "human_review_batch": 21,
+      "comparable_count": 20,
+      "exact_match_count": 18,
+      "exact_match_rate": 0.9
+    },
+    {
+      "human_review_batch": 22,
+      "comparable_count": 22,
+      "exact_match_count": 19,
+      "exact_match_rate": 0.8636363636363636
+    },
+    {
+      "human_review_batch": 23,
+      "comparable_count": 21,
+      "exact_match_count": 15,
+      "exact_match_rate": 0.7142857142857143
+    },
+    {
+      "human_review_batch": 24,
+      "comparable_count": 21,
+      "exact_match_count": 17,
+      "exact_match_rate": 0.8095238095238095
+    },
+    {
+      "human_review_batch": 25,
+      "comparable_count": 18,
+      "exact_match_count": 13,
+      "exact_match_rate": 0.7222222222222222
+    },
+    {
+      "human_review_batch": 26,
+      "comparable_count": 22,
+      "exact_match_count": 16,
+      "exact_match_rate": 0.7272727272727273
+    },
+    {
+      "human_review_batch": 27,
+      "comparable_count": 4,
+      "exact_match_count": 0,
+      "exact_match_rate": 0
+    },
+    {
+      "human_review_batch": 3,
+      "comparable_count": 21,
+      "exact_match_count": 15,
+      "exact_match_rate": 0.7142857142857143
+    },
+    {
+      "human_review_batch": 4,
+      "comparable_count": 15,
+      "exact_match_count": 9,
+      "exact_match_rate": 0.6
+    },
+    {
+      "human_review_batch": 5,
+      "comparable_count": 17,
+      "exact_match_count": 11,
+      "exact_match_rate": 0.6470588235294118
+    },
+    {
+      "human_review_batch": 6,
+      "comparable_count": 22,
+      "exact_match_count": 16,
+      "exact_match_rate": 0.7272727272727273
+    },
+    {
+      "human_review_batch": 7,
+      "comparable_count": 20,
+      "exact_match_count": 15,
+      "exact_match_rate": 0.75
+    },
+    {
+      "human_review_batch": 8,
+      "comparable_count": 18,
+      "exact_match_count": 13,
+      "exact_match_rate": 0.7222222222222222
+    },
+    {
+      "human_review_batch": 9,
+      "comparable_count": 22,
+      "exact_match_count": 19,
+      "exact_match_rate": 0.8636363636363636
+    }
+  ],
+  "formal_library_accuracy_benchmark_eligible": false,
+  "interpretation_constraint": "人工核验是对照标注而非经专家裁决的唯一金标准，因此一致率用于评价模型与人工规则判断的吻合程度，不直接表述为模型准确率。",
+  "external_api_used": false,
+  "formal_library_sha256": "45067290a2b45b3daf8911351ec6a30028fe23a51423391c911f7e398398e5e6",
+  "task_index_sha256": "19185054a869c150f95c8ff0da7496654fb1ae1fbffaae298f837d86d0023962",
+  "human_review_result_file_sha256": {
+    "人工核验_第001批_18原子_结果.json": "dc1c7ef36984a8ffa57cd7fc7f3368b9ccafc55a0d729f6e82aeb1ab0e99bba3",
+    "人工核验_第002批_19原子_结果.json": "4e3953e0b899de0975cba8c38aa19860c4b5f00bb5949ed847f51b30cc86c4ab",
+    "人工核验_第003批_21原子_结果.json": "f91ce87b013bf7d6c7591d11827bcdaa00eeb3d0adc94e335470df7cefd90dc0",
+    "人工核验_第004批_15原子_结果.json": "d00e39f632e46c75b166870c5b1f2aa084a27561450f2bf15447c522f866b80a",
+    "人工核验_第005批_18原子_结果.json": "a9d653d6d493da3ce528ee24f701e8cb0a30b308a3c812f22084046563d76b50",
+    "人工核验_第006批_22原子_结果.json": "a207ed70008fc0be64f14a215b370225a71b39019f736d8377112f2e69ee64e5",
+    "人工核验_第007批_22原子_结果.json": "0e55a772a0d61623502c47f2a87fa9168079ce65fc2b2920ffb4c76d610b5ea9",
+    "人工核验_第008批_20原子_结果.json": "869fa215c449f9ef47371b3ce8ba3207be95fd9330acc6b269cd647db5f16fcc",
+    "人工核验_第009批_22原子_结果.json": "02bf11cf5aef77b610db97ae34670a0e6b87c78d5b22683dce98c276a1d0e2c5",
+    "人工核验_第010批_21原子_结果.json": "56f369f88d79b246a7585549cbfb6533354eebf0971d92dfa36cdf3a4d17e3bd",
+    "人工核验_第011批_22原子_结果.json": "b89e6b390f0e52ce50ec818b2d6cf51574bdc06f40568c7ec90bf86e497f36ca",
+    "人工核验_第012批_21原子_结果.json": "271fa2d866f04c1bf681b985768359a3e31776271f5c84edc5f99aa3bcdae95d",
+    "人工核验_第013批_13原子_结果.json": "514a980e25d7a7136dc4d982c85bdc76a351a6ebaa1bdfb500128003bdbf1061",
+    "人工核验_第014批_21原子_结果.json": "4d9ea19ef64b489f1f6eec8747bcaf7c22d0db794ba20ba86cbca2817010c66a",
+    "人工核验_第015批_20原子_结果.json": "a2f87e1df69518d06401e52b7d56d77071ff09a278ff234d3e3e51ce76153eb1",
+    "人工核验_第016批_22原子_结果.json": "b3afdb6a290a47fe2f5d8eeda88d7045545450759e40d4bdf366844d575349ac",
+    "人工核验_第017批_21原子_结果.json": "1b50cc3739cf1d6ed7510de1f60710642c884f2999bb468cb63d5c7d1c1f9265",
+    "人工核验_第018批_19原子_结果.json": "0e7b5821ba74d205a1828bc431ed779a929891708fd1cad4adac20cec9550aba",
+    "人工核验_第019批_17原子_结果.json": "b2986f7327234883c3e5704bf6b0f5eee0bf59e994c731545ce99643b6258dce",
+    "人工核验_第020批_19原子_结果.json": "be9ef25534f31503a76bedadb5e65bb8926d98d933efc721a36123e75c541433",
+    "人工核验_第021批_20原子_结果.json": "d8654a792d17ffcefcb36ebe9013c0fbc84312e41f7b6f326a5690a0eee4afba",
+    "人工核验_第022批_22原子_结果.json": "92792dd66f39dd4a0b748ce799947215a37577fc92054e8a6e36badf2329b38b",
+    "人工核验_第023批_21原子_结果.json": "41a0181857139ee1ea952735b61d4e3f29db65324a576496b0bbab8ceb6d93c4",
+    "人工核验_第024批_21原子_结果.json": "0d4a6507ef46f96dc4ea719d9b181ecdaa37620c6d05798ae2c7fd945652f38d",
+    "人工核验_第025批_18原子_结果.json": "a38e27ab2127b5e77c3ff44b35d92d0c9c7e97c57353cc286835953b55e2476c",
+    "人工核验_第026批_22原子_结果.json": "08232aa2da4db42f5e83b95a3579022f62e0b8ac6a63dfc8214cda4e39bdac6b",
+    "人工核验_第027批_5原子_结果.json": "743247c25d4e49d23e8e1b80afd73f0d2e29ef5a50b31635104d67e19ffae5ae"
+  }
+}

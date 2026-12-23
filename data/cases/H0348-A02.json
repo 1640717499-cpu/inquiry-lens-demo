@@ -1,0 +1,35 @@
+{
+  "atomic_id": "H0348-A02",
+  "evaluation_sample_id": "H0348",
+  "pair_id": "PAIR_0705",
+  "company": "嘉寓股份",
+  "sec_code": "300117",
+  "report_year": "2022",
+  "question_no": "5",
+  "atomic_requirement": "说明是否符合相关法律法规规定",
+  "main_label": "证据不足",
+  "quality_tier": "B_LEGACY_VERIFIED_INPUT",
+  "risk_labels": [
+    "R11",
+    "R09"
+  ],
+  "reason": "仅声称符合法律法规，未引用具体法律条文或提供专业意见，缺乏外部证据。",
+  "evidence_quotes": [
+    "符合相关法律法规的规定"
+  ],
+  "preview": "说明是否符合相关法律法规规定｜仅声称符合法律法规，未引用具体法律条文或提供专业意见，缺乏外部证据。",
+  "inquiry_text": "（4）请补充说明辽宁朝阳嘉寓龙城75MW 风电场PC 项\n目业主方和项目总包方为同一主体的合理性，是否符合相关\n法律法规规定。",
+  "reply_evidence_text": "。\n回复：辽宁朝阳嘉寓龙城风电场PC项目业主方为朝阳嘉寓洁能科技有限公司，\n由公司子公司辽宁嘉寓建筑节能科技有限公司与业主方朝阳嘉寓直接签订PC 项目\n总承包合同，发包人为朝阳嘉寓，承包人为辽宁嘉寓，辽宁嘉寓系该项目的总承包\n人，也就是总包方，符合相关法律法规的规定，原问询函回复中关于朝阳PC 项目\n的项目总包方写成业主方的名称有误。",
+  "action_code": "A06",
+  "subject_code": "T11",
+  "evidence_slot_code": "E06",
+  "applicability": "APPLICABLE",
+  "rulebook_version": "问询透镜_v1.0_正式冻结版",
+  "accuracy_benchmark_eligible": false,
+  "human_review": {
+    "label": "充分回答",
+    "direction": "DEEPSEEK_STRICTER",
+    "reason": "回复更正主体后说明真实合同关系，并作出合规结论。",
+    "confidence": "HIGH"
+  }
+}

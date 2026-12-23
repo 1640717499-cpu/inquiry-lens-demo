@@ -1,0 +1,32 @@
+{
+  "atomic_id": "H0289-A01",
+  "evaluation_sample_id": "H0289",
+  "pair_id": "PAIR_0539",
+  "company": "ST工智",
+  "sec_code": "000584",
+  "report_year": "2022",
+  "question_no": "12",
+  "atomic_requirement": "说明公司就前述交易履行审议程序的情况",
+  "main_label": "充分回答",
+  "quality_tier": "B_LEGACY_VERIFIED_INPUT",
+  "risk_labels": [],
+  "reason": "回复明确给出了审议程序的具体时间、会议届次和审议议案，事实明细完整。",
+  "evidence_quotes": [
+    "2023年4月3日，公司第十二届董事会第二次会议审议通过了《关于出售参股公司股权的议案》"
+  ],
+  "preview": "说明公司就前述交易履行审议程序的情况｜回复明确给出了审议程序的具体时间、会议届次和审议议案，事实明细完整。",
+  "inquiry_text": "（2）说明你公司就前述交易履行审议程序及临时信息披露\n\n19\n义务的情况（如适用）。",
+  "reply_evidence_text": "）。\n公司回复：\n2023 年4 月3 日，公司第十二届董事会第二次会议审议通过了《关于出售参股公司股\n权的议案》，并于2023 年4 月4 日发布《哈工智能：第十二届董事会第二次会议决议公\n告》。",
+  "action_code": "A01",
+  "subject_code": "T14",
+  "evidence_slot_code": "E01",
+  "applicability": "APPLICABLE",
+  "rulebook_version": "问询透镜_v1.0_正式冻结版",
+  "accuracy_benchmark_eligible": false,
+  "human_review": {
+    "label": "充分回答",
+    "direction": "EXACT_MATCH",
+    "reason": "回复明确交代交易的董事会审议时间和议案。",
+    "confidence": "HIGH"
+  }
+}

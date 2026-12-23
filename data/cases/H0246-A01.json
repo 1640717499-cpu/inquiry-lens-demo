@@ -1,0 +1,35 @@
+{
+  "atomic_id": "H0246-A01",
+  "evaluation_sample_id": "H0246",
+  "pair_id": "PAIR_0483",
+  "company": "紫天科技",
+  "sec_code": "300280",
+  "report_year": "2021",
+  "question_no": "2",
+  "atomic_requirement": "逐项列示函证公司的基本情况，包括公司名称、注册地址、主要办公地点、发函地址、法定代表人、注册资本、成立时间、主营业务",
+  "main_label": "未回答",
+  "quality_tier": "B_LEGACY_VERIFIED_INPUT",
+  "risk_labels": [
+    "R02",
+    "R12"
+  ],
+  "reason": "回复未列示任何函证公司的基本情况明细，仅以商业机密为由称已向交易所报备，属于回避披露要求。",
+  "evidence_quotes": [
+    "鉴于问询函要求披露函证公司的基本情况，涉及函证公司的商业机密，2020年度函证公司的基本情况已向交易所报备"
+  ],
+  "preview": "逐项列示函证公司的基本情况，包括公司名称、注册地址、主要办公地点、发函地址、法定代表人、注册资本、成立时间、主营业务｜回复未列示任何函证公司的基本情况明细，仅以商业机密为由称已向交易所报备，属于回避披露要求。",
+  "inquiry_text": "（1）逐项列示函证公司的基本情况，包括但不限于公司名称、\n注册地址、主要办公地点、发函地址、法定代表人、注册资本、成立\n时间、主营业务，与你公司、公司控股股东、董监高及其关联方是否\n存在关联关系，并说明21 家公司发函地址位于境内、与注册地址不\n符的原因。",
+  "reply_evidence_text": "。\n鉴于问询函要求披露函证公司的基本情况，涉及函证公司的商业机密，2020 年\n度函证公司的基本情况已向交易所报备，函证公司与公司、公司控股股东、董监高\n及其关联方不存在关联关系。除了1 家注册于BVI（英属维尔京群岛），其余均在香\n港注册，但是实际运营团队基本均在境内，分布于广州、北京、上海、深圳等城市\n（比如Marketlogic Technology Limited 注册地址为香港，主要办公地点在广州，并不\n影响实际业务合作），发函地址与其实际经营地相符，因此，有21 家客户及供应商\n发函地址位于境内。\n二、",
+  "action_code": "A01",
+  "subject_code": "T01",
+  "evidence_slot_code": "E01",
+  "applicability": "APPLICABLE",
+  "rulebook_version": "问询透镜_v1.0_正式冻结版",
+  "accuracy_benchmark_eligible": false,
+  "human_review": {
+    "label": "REVIEW_REQUIRED",
+    "direction": "SOURCE_REVIEW_REQUIRED",
+    "reason": "回复明确将所要求的函证公司明细置于另行报备材料，当前证据包未包含该材料，必须回查报备文件后判断。",
+    "confidence": "LOW"
+  }
+}

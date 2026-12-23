@@ -1,0 +1,34 @@
+{
+  "atomic_id": "H0225-A01",
+  "evaluation_sample_id": "H0225",
+  "pair_id": "PAIR_0436",
+  "company": "真视通",
+  "sec_code": "002771",
+  "report_year": "2021",
+  "question_no": "5",
+  "atomic_requirement": "结合库存商品的具体构成说明其期末余额较期初未发生变动的原因",
+  "main_label": "部分回答",
+  "quality_tier": "B_LEGACY_VERIFIED_INPUT",
+  "risk_labels": [
+    "R02"
+  ],
+  "reason": "回复仅说明库存商品为外购的100台V6呼吸机，但未提供期初、期末余额的具体构成明细及变动对比，未充分说明未发生变动的原因。",
+  "evidence_quotes": [
+    "库存商品1,415.93 万元为外购的100 台V6 呼吸机，库龄为1-2 年。"
+  ],
+  "preview": "结合库存商品的具体构成说明其期末余额较期初未发生变动的原因｜回复仅说明库存商品为外购的100台V6呼吸机，但未提供期初、期末余额的具体构成明细及变动对比，未充分说明未发生变动的原因。",
+  "inquiry_text": "（1）结合库存商品的具体构成说明其期末余额较期初未发\n生变动且未计提存货跌价准备的原因。",
+  "reply_evidence_text": "。\n库存商品1,415.93 万元为外购的100 台V6 呼吸机，库龄为1-2 年。2022 年3 月，公司\n已经签署销售合同，售价16 万元/台，已交付20 台并收到货款。由于呼吸机销售价格与库\n存单价基本一致，未产生重大损益，故公司认为本期无需计提跌价准备。\n2、",
+  "action_code": "A01",
+  "subject_code": "T03",
+  "evidence_slot_code": "E01",
+  "applicability": "APPLICABLE",
+  "rulebook_version": "问询透镜_v1.0_正式冻结版",
+  "accuracy_benchmark_eligible": false,
+  "human_review": {
+    "label": "部分回答",
+    "direction": "EXACT_MATCH",
+    "reason": "回复披露具体构成和期后销售，但以期后事项替代了对报告期余额未发生变动原因的说明。",
+    "confidence": "HIGH"
+  }
+}

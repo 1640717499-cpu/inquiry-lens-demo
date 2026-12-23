@@ -1,0 +1,32 @@
+{
+  "atomic_id": "H0308-A02",
+  "evaluation_sample_id": "H0308",
+  "pair_id": "PAIR_0597",
+  "company": "方正电机",
+  "sec_code": "002196",
+  "report_year": "2022",
+  "question_no": "5",
+  "atomic_requirement": "说明是否对上市公司存在不利影响",
+  "main_label": "充分回答",
+  "quality_tier": "B_LEGACY_VERIFIED_INPUT",
+  "risk_labels": [],
+  "reason": "回复明确说明未新增资助、已处置股权并产生处置收益，因此未造成不利影响，结论清晰。",
+  "evidence_quotes": [
+    "未向ELECTROBUS EUROPE ZRT.新增提供财务资助，且本公司已于2023 年3 月处置绿脉欧洲股权，产生处置收益，未对上市公司造成不利影响"
+  ],
+  "preview": "说明是否对上市公司存在不利影响｜回复明确说明未新增资助、已处置股权并产生处置收益，因此未造成不利影响，结论清晰。",
+  "inquiry_text": "（2）结合对第4 问的回复，说明你公司对外提供财务资助\n的原因（如适用），是否对上市公司存在不利影响。",
+  "reply_evidence_text": "。\n本公司于2021 年12 月同一控制下收购绿脉欧洲，收购时绿脉欧洲已向其\n联营公司ELECTROBUS EUROPE ZRT.提供财务资助。绿脉欧洲（49%）与IKARUS\nElectric ZRt（51%）共同投资ELECTROBUS EUROPE ZRT.，ELECTROBUS EUROPE\nZRT.主营新能源电动专用车的技术开发，前期需要大量研发资金投入，绿脉欧\n洲和IKARUS Electric ZRt 按持股比例提供资金。本公司收购绿脉欧洲后，未\n向ELECTROBUS EUROPE ZRT.新增提供财务资助，且本公司已于2023 年3 月处\n置绿脉欧洲股权，产生处置收益，未对上市公司造成不利影响。",
+  "action_code": "A07",
+  "subject_code": "T05",
+  "evidence_slot_code": "E07",
+  "applicability": "APPLICABLE",
+  "rulebook_version": "问询透镜_v1.0_正式冻结版",
+  "accuracy_benchmark_eligible": false,
+  "human_review": {
+    "label": "充分回答",
+    "direction": "EXACT_MATCH",
+    "reason": "回复结合未新增投入和退出收益，对上市公司影响作出明确判断。",
+    "confidence": "HIGH"
+  }
+}

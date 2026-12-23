@@ -1,0 +1,34 @@
+{
+  "atomic_id": "H0328-A03",
+  "evaluation_sample_id": "H0328",
+  "pair_id": "PAIR_0653",
+  "company": "贝因美",
+  "sec_code": "002570",
+  "report_year": "2022",
+  "question_no": "12",
+  "atomic_requirement": "说明是否存在继续延期风险",
+  "main_label": "部分回答",
+  "quality_tier": "B_LEGACY_VERIFIED_INPUT",
+  "risk_labels": [
+    "R04"
+  ],
+  "reason": "回复指出主要风险是施工单位不配合，但未明确判断是否存在继续延期风险，也未分析风险影响。",
+  "evidence_quotes": [
+    "本次延期的主要风险仍然在于施工单位因各种主客观原因不配合施工的风险。"
+  ],
+  "preview": "说明是否存在继续延期风险｜回复指出主要风险是施工单位不配合，但未明确判断是否存在继续延期风险，也未分析风险影响。",
+  "inquiry_text": "（3）评估并列示募投项目的后续建设计划和时间进度，说\n明本次延期后能否按计划投入使用，是否存在继续延期风险。",
+  "reply_evidence_text": "。\n公司回复：\n（1）本项目后续的建设计划（关键节点）：\n1）2023 年6 月30 日之前，完成消防施工，具备消防验收条件；\n2）2023 年6 月30 日之前，取得调制乳粉生产许可证；\n3）2023 年9 月30 日之前，完成消防验收，完成联合验收，满足使用条件。\n（2）本次延期的主要风险仍然在于施工单位因各种主客观原因不配合施工的风\n险。公司将密切关注相关风险，做好防范预案，确保如期通过验收投入使用。",
+  "action_code": "A07",
+  "subject_code": "T01",
+  "evidence_slot_code": "E07",
+  "applicability": "APPLICABLE",
+  "rulebook_version": "问询透镜_v1.0_正式冻结版",
+  "accuracy_benchmark_eligible": false,
+  "human_review": {
+    "label": "充分回答",
+    "direction": "DEEPSEEK_STRICTER",
+    "reason": "回复直接识别继续延期的核心风险并交代防范安排。",
+    "confidence": "HIGH"
+  }
+}

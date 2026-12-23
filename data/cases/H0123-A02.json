@@ -1,0 +1,35 @@
+{
+  "atomic_id": "H0123-A02",
+  "evaluation_sample_id": "H0123",
+  "pair_id": "PAIR_0253",
+  "company": "首华燃气",
+  "sec_code": "300483",
+  "report_year": "2020",
+  "question_no": "5",
+  "atomic_requirement": "说明本期未计提减值准备的合理性",
+  "main_label": "部分回答",
+  "quality_tier": "B_LEGACY_VERIFIED_INPUT",
+  "risk_labels": [
+    "R04",
+    "R13"
+  ],
+  "reason": "回复给出结论和简单理由，但未提供量化数据或外部证据支持，合理性论证不充分。",
+  "evidence_quotes": [
+    "截至2020年末公司固定资产不存在明显的减值迹象，因此未计提固定资产减值准备具有合理性"
+  ],
+  "preview": "说明本期未计提减值准备的合理性｜回复给出结论和简单理由，但未提供量化数据或外部证据支持，合理性论证不充分。",
+  "inquiry_text": "（2）结合固定资产减值测试的具体过程说明本期未计提减值准\n备的合理性。",
+  "reply_evidence_text": "。\n根据会计准则相关规定，企业应当在资产负债表日判断资产是否存在可能发\n生减值的迹象，对于存在减值迹象的，应当进行减值测试。减值测试结果表明资\n产的可收回金额低于其账面价值的，按其差额计提减值准备并计入减值损失。\n根据准则规定，公司在考虑固定资产减值问题时首先判断固定资产是否存在\n减值迹象，经判断，公司经营所处的经济、技术及法律等环境未发生重大变化，\n天然气生产经营情况保持稳步增长，同时未发现公司存在损坏、闲置或终止使用\n的大额固定资产，因此截至2020 年末公司固定资产不存在明显的减值迹象，因\n此未计提固定资产减值准备具有合理性。\n\n问题 6",
+  "action_code": "A05",
+  "subject_code": "T04",
+  "evidence_slot_code": "E05",
+  "applicability": "APPLICABLE",
+  "rulebook_version": "问询透镜_v1.0_正式冻结版",
+  "accuracy_benchmark_eligible": false,
+  "human_review": {
+    "label": "充分回答",
+    "direction": "DEEPSEEK_STRICTER",
+    "reason": "回复以多项内外部减值迹象检查支撑本期未计提的合理性。",
+    "confidence": "HIGH"
+  }
+}
